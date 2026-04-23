@@ -1,0 +1,39 @@
+{% extends "layout.html" %} {% block content %}
+
+<div class="row justify-content-center mt-5">
+  <div class="col-md-4">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h4 class="mb-4 text-center">Login</h4>
+        <form action="/login" method="post">
+          <div class="mb-3">
+            <input
+              class="form-control"
+              autocomplete="off"
+              type="text"
+              autofocus
+              placeholder="Username"
+              value="{{ username }}"
+              name="username" />
+          </div>
+          <div class="mb-3">
+            <input
+              class="form-control"
+              autocomplete="off"
+              type="password"
+              placeholder="Password"
+              name="password" />
+          </div>
+          <div class="d-grid">
+            <button class="btn btn-primary" type="submit">Login</button>
+          </div>
+        </form>
+        <p class="text-center mt-3 mb-0">
+          Don't have an account? <a href="/register">Register</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock content %}

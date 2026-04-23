@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Flask Session
+flask_session/
+
+# Database
+finance.db
+
+# ZIP
+*.zip
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
