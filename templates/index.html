@@ -1,16 +1,14 @@
 {% extends "layout.html" %} {% block content %}
 
 <div class="row justify-content-center mt-5">
-  <div class="col-md-6 text-center">
-    <h4 class="mb-5">Welcome back {{username }} 👋</h4>
+  <div class="col-md-7 text-center">
+    <h4 class="mb-5 section-title">Welcome back, {{ username }} 👋</h4>
 
-    <!-- Balance Circle -->
     <div class="balance-circle mx-auto mb-5">
       <span class="balance-label">Balance</span>
       <span class="balance-amount">${{ balance }}</span>
     </div>
 
-    <!-- Income & Expenses -->
     <div class="row g-3">
       <div class="col-6">
         <div class="stat-box income">

@@ -1,12 +1,12 @@
 {% extends "layout.html" %} {% block content %}
 
 <div class="d-flex justify-content-between align-items-center mb-4">
-  <h4 class="mb-0">Transaction History</h4>
+  <h4 class="mb-0 section-title">Transaction History</h4>
   <a href="/add" class="btn btn-primary btn-sm">+ Add</a>
 </div>
 
 <div class="card shadow-sm">
-  <div class="card-body p-0">
+  <div class="card-body p-0 table-responsive">
     <table class="table table-hover mb-0">
       <thead class="table-light">
         <tr>
@@ -27,8 +27,8 @@
             <span class="badge bg-danger">Expense</span>
             {% endif %}
           </td>
-          <td>{{ transaction["category"] }}</td>
-          <td>{{ transaction["amount"] }}</td>
+          <td>{{ transaction["category"]|title }}</td>
+          <td>${{ transaction["amount"] }}</td>
           <td>{{ transaction["note"] or "—" }}</td>
           <td>{{ transaction["date"] }}</td>
         </tr>
